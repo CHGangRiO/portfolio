@@ -12,8 +12,7 @@
     { id: "projects", label: "프로젝트", href: "index.html#projects" },
     { id: "documents", label: "문서", href: "index.html#documents" }
   ];
-  // 서브 페이지는 해당 메뉴를 현재 위치로 표시
-  var current = { about: "documents", resume: "documents" }[page] || page;
+  var current = page;
 
   var header = document.getElementById("site-header");
   if (header) {
