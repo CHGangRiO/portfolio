@@ -15,7 +15,7 @@ window.SITE_CONFIG = {
 
   // 프로젝트별 링크
   links: {
-    p01Repo: "https://github.com/CHGangRiO/p-11u-mg-ps",
+    p01Repo: "https://github.com/CHGangRiO/Unity6-3DAction",
     p02Video: "https://youtu.be/BVLWR92e69k",
     p03Video: "https://youtu.be/ne0xWQ3QdaQ?t=1378",
     p04Video: "https://youtu.be/XgCDOgs6F3U",
