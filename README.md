@@ -5,15 +5,13 @@
 ## 폴더 구성
 
 ```
-index.html          메인 (지원 분야 · 프로필 · 기술 스택 · 프로젝트 · 지원 문서)
-about.html          자기소개서
-resume.html         이력
+index.html          메인 (지원 분야 · 프로필 · 기술 스택 · 프로젝트 · 포트폴리오)
 projects/p01~p04    프로젝트 상세
 assets/css          스타일 (색상은 style.css 맨 위 :root 에서 변경)
 assets/js/config.js 링크 · 연락처 설정  ← 자주 고치는 파일
 assets/js/site.js   공통 헤더/푸터, 유튜브, 이미지 확대
 assets/img          이미지 (증명사진은 공개하지 않음)
-assets/docs         지원 문서 PDF
+assets/docs         포트폴리오 PDF 8개 (회사에 제출하는 파일과 같은 파일)
 .htaccess           cafe24(Apache) 서버 설정
 ```
 

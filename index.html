@@ -12,7 +12,7 @@
   <meta name="theme-color" content="#0f1830">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="assets/css/style.css?v=9">
+  <link rel="stylesheet" href="assets/css/style.css?v=10">
 </head>
 <body data-page="home" data-root="">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
@@ -58,7 +58,7 @@
                 </a>
                 <a class="chip-link" href="#documents">
                   <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 1.5h5l3 3v10H4z"/><path d="M9 1.5v3h3M6 8h4M6 11h4"/></svg>
-                  지원 문서
+                  포트폴리오
                 </a>
               </div>
             </div>
@@ -247,47 +247,79 @@
     <section class="home-section" id="documents">
       <div class="container">
         <div class="home-head reveal">
-          <h2><span class="no">03</span>지원 문서</h2>
-          <p>웹에서 바로 읽거나 PDF로 열어 볼 수 있습니다.</p>
+          <h2><span class="no">03</span>포트폴리오</h2>
+          <p>회사에 제출한 문서와 같은 PDF입니다. 같은 프로젝트가 여러 문서에 나올 수 있습니다.</p>
         </div>
+        <h3 class="doc-group">전체 보기</h3>
+        <div class="doc-grid doc-grid-1">
+          <article class="doc-card doc-card-wide reveal">
+            <h4>통합본</h4>
+            <p>Unity와 C++, 클라이언트와 서버, 몬스터 AI까지 다룬 범위를 한 번에 보여 줍니다.</p>
+            <span class="doc-meta">PDF · 55쪽 · 3.6MB</span>
+            <div class="doc-actions">
+              <a class="btn btn-dark btn-sm" data-link="portfolioTotal" target="_blank" rel="noopener" aria-label="통합본 PDF 열기">PDF 열기</a>
+            </div>
+          </article>
+        </div>
+        <h3 class="doc-group">분야별로 보기</h3>
         <div class="doc-grid">
           <article class="doc-card reveal">
-            <span class="doc-icon" aria-hidden="true">DOC</span>
-            <h3>자기소개서</h3>
-            <p>성장과정 · 성격 장단점 · 지원동기 · 입사 후 포부</p>
-            <span class="doc-meta">PDF · 3쪽 · 280KB</span>
+            <h4>Unity 클라이언트</h4>
+            <p>자주 바뀌는 값은 데이터로 분리하고, 고치기 쉬운 구조로 만듭니다. 생긴 문제는 재현하고 원인을 찾아 고칩니다.</p>
+            <span class="doc-meta">PDF · 40쪽 · 2.8MB</span>
             <div class="doc-actions">
-              <a class="btn btn-dark btn-sm" href="about.html">웹에서 읽기</a>
-              <a class="btn btn-outline btn-sm" data-link="coverLetterPdf" target="_blank" rel="noopener">PDF 열기</a>
+              <a class="btn btn-dark btn-sm" data-link="portfolioUnity" target="_blank" rel="noopener" aria-label="Unity 클라이언트 PDF 열기">PDF 열기</a>
             </div>
           </article>
           <article class="doc-card reveal">
-            <span class="doc-icon" aria-hidden="true">CV</span>
-            <h3>입사지원서</h3>
-            <p>직무 경험 · 프로젝트 · 교육 · 학력 · 경력 · 자격증</p>
-            <span class="doc-meta">웹 페이지 · PDF 3쪽</span>
+            <h4>C++ 클라이언트</h4>
+            <p>DirectX 11 자체 제작 엔진 위에서 전투, 멀티플레이, 몬스터 AI를 C++로 구현합니다.</p>
+            <span class="doc-meta">PDF · 33쪽 · 2.2MB</span>
             <div class="doc-actions">
-              <a class="btn btn-dark btn-sm" href="resume.html">웹에서 보기</a>
-              <a class="btn btn-outline btn-sm" data-link="applicationPdf" target="_blank" rel="noopener">PDF 열기</a>
+              <a class="btn btn-dark btn-sm" data-link="portfolioCpp" target="_blank" rel="noopener" aria-label="C++ 클라이언트 PDF 열기">PDF 열기</a>
             </div>
           </article>
           <article class="doc-card reveal">
-            <span class="doc-icon" aria-hidden="true">PDF</span>
-            <h3>포트폴리오</h3>
-            <p>CharacterSurvivors의 구조 설계와 측정, 트러블슈팅 3건</p>
-            <span class="doc-meta">PDF · 21쪽</span>
+            <h4>게임 서버</h4>
+            <p>판정은 서버가 맡고, 게임 상태는 스레드 하나만 바꾸게 해서 여러 명의 화면을 맞춥니다.</p>
+            <span class="doc-meta">PDF · 18쪽 · 1.4MB</span>
             <div class="doc-actions">
-              <a class="btn btn-dark btn-sm" data-link="portfolioPdf" target="_blank" rel="noopener">PDF 열기</a>
-              <a class="btn btn-outline btn-sm" data-link="notion">Notion에서 보기</a>
+              <a class="btn btn-dark btn-sm" data-link="portfolioServer" target="_blank" rel="noopener" aria-label="게임 서버 PDF 열기">PDF 열기</a>
             </div>
           </article>
           <article class="doc-card reveal">
-            <span class="doc-icon" aria-hidden="true">PDF</span>
-            <h3>기술소개서</h3>
-            <p>DirectX11 개인·팀, DirectX9 팀 프로젝트의 구현 상세와 코드</p>
-            <span class="doc-meta">PDF · 62쪽 · 28MB</span>
+            <h4>소프트웨어 개발</h4>
+            <p>반복해서 고치는 일을 툴과 데이터로 줄이고, 저장 파일이 깨져도 복구되게 만듭니다.</p>
+            <span class="doc-meta">PDF · 19쪽 · 1.1MB</span>
             <div class="doc-actions">
-              <a class="btn btn-dark btn-sm" data-link="techPdf" target="_blank" rel="noopener">PDF 열기</a>
+              <a class="btn btn-dark btn-sm" data-link="portfolioSoftware" target="_blank" rel="noopener" aria-label="소프트웨어 개발 PDF 열기">PDF 열기</a>
+            </div>
+          </article>
+        </div>
+        <h3 class="doc-group">프로젝트별로 보기</h3>
+        <div class="doc-grid doc-grid-3">
+          <article class="doc-card reveal">
+            <h4>CharacterSurvivors</h4>
+            <p>Unity 게임 하나를 혼자 구현부터 빌드까지 만들고, 그 과정에서 생긴 문제를 고친 기록입니다.</p>
+            <span class="doc-meta">PDF · 33쪽 · 1.8MB</span>
+            <div class="doc-actions">
+              <a class="btn btn-dark btn-sm" data-link="portfolioCharacterSurvivors" target="_blank" rel="noopener" aria-label="CharacterSurvivors PDF 열기">PDF 열기</a>
+            </div>
+          </article>
+          <article class="doc-card reveal">
+            <h4>Code Vein 모작과 멀티플레이</h4>
+            <p>혼자 하던 액션 게임의 전투를 만들고, 그 게임에 서버를 붙여 여러 명이 함께 싸우게 넓혔습니다.</p>
+            <span class="doc-meta">PDF · 31쪽 · 1.7MB</span>
+            <div class="doc-actions">
+              <a class="btn btn-dark btn-sm" data-link="portfolioCodeVein" target="_blank" rel="noopener" aria-label="Code Vein 모작과 멀티플레이 PDF 열기">PDF 열기</a>
+            </div>
+          </article>
+          <article class="doc-card reveal">
+            <h4>RE4 모작</h4>
+            <p>5인 팀에서 몬스터를 전담해 행동 트리와 에디터, 일반 몬스터, 보스까지 만들었습니다.</p>
+            <span class="doc-meta">PDF · 24쪽 · 1.5MB</span>
+            <div class="doc-actions">
+              <a class="btn btn-dark btn-sm" data-link="portfolioRe4" target="_blank" rel="noopener" aria-label="RE4 모작 PDF 열기">PDF 열기</a>
             </div>
           </article>
         </div>
@@ -296,7 +328,7 @@
   </main>
 
   <footer id="site-footer"></footer>
-  <script src="assets/js/config.js?v=9"></script>
-  <script src="assets/js/site.js?v=5"></script>
+  <script src="assets/js/config.js?v=10"></script>
+  <script src="assets/js/site.js?v=6"></script>
 </body>
 </html>

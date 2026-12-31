@@ -28,9 +28,13 @@ window.SITE_CONFIG = {
 
   // 문서 PDF 경로 (사이트 루트 기준 또는 외부 주소). 비워 두면 PDF 버튼이 숨겨집니다.
   docs: {
-    coverLetterPdf: "/assets/docs/cover-letter.pdf",
-    applicationPdf: "https://drive.google.com/file/d/1FaISWnThPNcLHaaw2GBiAKr9sIGWaGDL/view?usp=drive_link",   // Google Drive
-    portfolioPdf: "https://drive.google.com/file/d/16mVGHSSFp5r8kyXYo9bVml-geDNTerok/view?usp=sharing",     // Google Drive
-    techPdf: "/assets/docs/tech-intro.pdf"
+    portfolioTotal: "/assets/docs/portfolio-total.pdf",
+    portfolioUnity: "/assets/docs/portfolio-unity.pdf",
+    portfolioCpp: "/assets/docs/portfolio-cpp.pdf",
+    portfolioServer: "/assets/docs/portfolio-server.pdf",
+    portfolioSoftware: "/assets/docs/portfolio-software.pdf",
+    portfolioCharacterSurvivors: "/assets/docs/portfolio-character-survivors.pdf",
+    portfolioCodeVein: "/assets/docs/portfolio-code-vein.pdf",
+    portfolioRe4: "/assets/docs/portfolio-re4.pdf"
   }
 };
